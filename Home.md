@@ -26,6 +26,8 @@ En bugg upptäckt, se felrapport https://discourse.openehr.org/t/bug-when-saving
 
 TODO: infoga bilder här
 
+
+
 … 
 
 Nedan följer valda delar från readme-filen i https://github.com/modellbibliotek/CKM-mirror
